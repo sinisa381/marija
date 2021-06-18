@@ -1,0 +1,16 @@
+@import "../../styles/base/variables.scss";
+
+.chooseRecipients {
+
+  max-width: calc(900px + #{$section-spacer*2});
+  margin: 0 auto;
+  padding-left: $section-spacer;
+  padding-right: $section-spacer;
+
+  @include media-breakpoint-down(md) {
+    max-width: calc(900px + #{$section-spacer});
+    margin: 0 auto;
+    padding-left: $section-spacer/2;
+    padding-right: $section-spacer/2;
+  }
+}

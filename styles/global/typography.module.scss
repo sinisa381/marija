@@ -1,0 +1,227 @@
+@import "../base/variables.scss";
+
+.titleLarge {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.titleBase {
+  font-size: 2rem;
+}
+
+.titleDashboard {
+  font-size: 3rem;
+  font-weight: 500;
+  font-family: $font-family-base;
+}
+
+.titleBaseMedium {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.titleBig {
+  font-size: 4.5625rem;
+}
+
+.textRegular {
+  font-size: 1.5rem;
+}
+
+.textLight {
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+.textMedium {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.titleLight {
+  font-size: 7rem;
+  color: $white;
+}
+
+.titleMedium {
+  font-size: 3.375rem;
+}
+
+.textSemi {
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+.labelVertical {
+  writing-mode: vertical-rl;
+  transform-origin: center center;
+  transform: rotate(-180deg);
+  color: $primary;
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-transform: uppercase;
+
+  @media (max-height: 700px) {
+    writing-mode: horizontal-tb;
+    transform: rotate(0);
+    font-size: 1.2rem;
+  }
+}
+
+.smallLight {
+  color: $white;
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.textRegularMed {
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.textMediumPrimary {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: $primary-active;
+}
+
+.textMediumSm {
+  font-size: 1.125rem;
+  font-weight: 500;
+
+  span {
+    color: $primary;
+    font-weight: 400;
+  }
+}
+
+.textSmallLight {
+  font-size: 1.125rem;
+  font-weight: 300;
+}
+
+.textPrimarySmall {
+  color: $primary;
+  font-weight: 300;
+  font-size: 1.25rem;
+}
+
+.textRegularMd {
+  font-weight: 400;
+  font-size: 1.25rem;
+}
+
+.textLightMd {
+  font-weight: 300;
+  font-size: 1.25rem;
+}
+
+.textSmallPrimary {
+  font-size: 1rem;
+  color: $primary;
+}
+
+.c1 {
+  color: $gray-2;
+}
+
+.c2 {
+  color: $gray-5;
+}
+
+@include media-breakpoint-down(lg) {
+  .titleLarge {
+    font-size: 2rem;
+  }
+  .titleBase {
+    font-size: 1.8rem;
+  }
+  .titleBig {
+    font-size: 3.2rem;
+    margin-bottom: 1.8rem;
+  }
+  .textRegular {
+    font-size: 1.2rem;
+  }
+  .textLight {
+    font-size: 1.2rem;
+  }
+  .textMedium {
+    font-size: 1.2rem;
+  }
+  .titleMedium {
+    font-size: 2.8rem;
+    margin-bottom: 1.8rem;
+  }
+  .textSemi {
+    font-size: 1rem;
+  }
+  .titleLight {
+    font-size: 4rem;
+  }
+  .textPrimarySmall {
+    font-size: 1rem;
+  }
+  .titleBaseMedium {
+    font-size: 1.6rem;
+  }
+  .textRegularMd {
+    font-size: 1rem;
+  }
+  .textLightMd {
+    font-size: 1rem;
+  }
+  .titleDashboard {
+    font-size: 2rem;
+  }
+  .textSmallLight {
+    font-size: 1rem;
+  }
+  .textMediumPrimary{
+    font-size: 1rem;
+  }
+  .textRegularMed{
+    font-size: 1rem;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .titleLarge {
+    font-size: 1.8rem;
+  }
+  .titleBase {
+    font-size: 1.4rem;
+  }
+  .titleBig {
+    font-size: 2rem;
+    margin-bottom: 1.4rem;
+  }
+  .textRegular {
+    font-size: 1rem;
+  }
+  .textLight {
+    font-size: 1rem;
+  }
+  .textMedium {
+    font-size: 1rem;
+  }
+  .titleMedium {
+    font-size: 1.8rem;
+    margin-bottom: 1.4rem;
+  }
+  .textSemi {
+    font-size: 0.75rem;
+  }
+  .titleLight {
+    font-size: 2rem;
+  }
+  .smallLight {
+    font-size: 1rem;
+  }
+  .titleBaseMedium {
+    font-size: 1.4rem;
+  }
+  .titleDashboard {
+    font-size: 1.8rem;
+  }
+}

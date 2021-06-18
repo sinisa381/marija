@@ -1,0 +1,180 @@
+@import "../../styles/base/variables.scss";
+
+.fadeInOut {
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all $transition $transition-timing-2;
+
+  &:global(.active) {
+    opacity: 1;
+    transition-delay: 300ms;
+    transform: translateY(0);
+  }
+
+  &:global(.next) {
+    transform: translateY(100px);
+
+    &:global(.active) {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  &:global(.prev) {
+    transform: translateY(-100px);
+
+    &:global(.active) {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+.maskTop {
+  overflow: hidden;
+  transition: clip-path $transition $transition-timing-2;
+  clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+
+  &:global(.stay-visible) {
+    transition-delay: 900ms !important;
+  }
+
+  &:global(.active) {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  &:global(.next) {
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+
+    &:global(.active) {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+  }
+
+  &:global(.prev) {
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);
+
+    &:global(.active) {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    }
+  }
+}
+
+.maskBottom {
+  overflow: hidden;
+  transition: clip-path $transition $transition-timing-2;
+  clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);
+
+  &:global(.stay-visible) {
+    transition-delay: 600ms !important;
+  }
+
+  &:global(.active) {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+  }
+
+  &:global(.next) {
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);
+
+    &:global(.active) {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    }
+  }
+
+  &:global(.prev) {
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+
+    &:global(.active) {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+  }
+}
+
+.maskAdvancedTop {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+
+  :global(.mskadv-shape) {
+    z-index: 2;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: $primary;
+  }
+
+  :global(.mskadv-inner) {
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    transition: clip-path $transition $transition-timing-2;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  }
+
+  &:global(.active) {
+    :global(.mskadv-inner) {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+  }
+
+  &:global(.next) {
+    :global(.mskadv-inner) {
+      clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+
+    &:global(.active) {
+      :global(.mskadv-inner) {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+      }
+    }
+  }
+
+  &:global(.prev) {
+    :global(.mskadv-inner) {
+      clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);
+    }
+
+    &:global(.active) {
+      :global(.mskadv-inner) {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+      }
+    }
+  }
+}
+
+.maskAdvancedBottom {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+
+  :global(.mskadv-shape) {
+    z-index: 2;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: translateY(102%);
+    background-color: $primary;
+  }
+
+  :global(.mskadv-inner) {
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    transition: clip-path $transition $transition-timing-2;
+    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);
+  }
+
+  &:global(.active) {
+    :global(.mskadv-inner) {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    }
+    :global(.mskadv-shape) {
+      transition: transform $transition $transition-timing-2;
+      transform: translateY(-102%);
+    }
+  }
+}

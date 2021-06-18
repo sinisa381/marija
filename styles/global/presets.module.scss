@@ -1,0 +1,204 @@
+@import "../base/variables.scss";
+
+.logo {
+  width: 100px;
+  height: auto;
+
+  &:global(.active) {
+    width: 100px;
+  }
+
+  @include media-breakpoint-down(md) {
+    width: 87px;
+
+    &:global(.active) {
+      width: 87px;
+    }
+  }
+}
+
+.loaderWhite {
+  width: 1.2rem;
+  height: 1.2rem;
+  circle {
+    stroke: $white;
+  }
+}
+
+.selectLight {
+  flex-shrink: 0;
+  min-width: 160px;
+  max-width: 100%;
+
+  &:global(.bordered) {
+    position: relative;
+
+    :global(.acr-select__single-value) {
+      color: $black;
+      font-weight: 400;
+    }
+
+    :global(.acr-select__control) {
+      min-height: 4rem;
+    }
+
+    &::before {
+      content: "";
+      width: 100%;
+      height: 1px;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      background-color: $gray;
+    }
+  }
+
+  * {
+    // cursor: none !important;
+  }
+
+  &:global(.white) {
+    :global(.acr-select__control) {
+      background-color: $white;
+    }
+  }
+
+  :global(.acr-select__value-container) {
+    padding-left: 0.9rem;
+  }
+
+  :global(.acr-select__single-value),
+  :global(.acr-select__placeholder) {
+    display: flex;
+    align-items: center;
+    color: $gray-2;
+    font-weight: 300;
+    font-size: 1.25rem;
+
+    svg {
+      font-size: 1rem;
+      margin-right: 0.5rem;
+    }
+
+    > * {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  :global(.acr-select__menu) {
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  :global(.acr-select__menu-list) {
+    padding: 0;
+    border: none;
+    overflow: hidden;
+  }
+
+  :global(.acr-select__option) {
+    font-size: 1.125rem;
+    color: $gray-2;
+    font-weight: 300;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+  }
+
+  :global(.acr-select__option.acr-select__option--is-focused) {
+    background-color: rgba($primary, 0.1);
+  }
+
+  :global(.acr-select__option.acr-select__option--is-selected) {
+    background-color: rgba($primary, 1);
+    color: $black;
+  }
+
+  :global(.acr-select__control) {
+    background-color: transparent;
+    border-radius: 4px;
+    box-shadow: none;
+    min-height: 46px;
+    border: 1px solid transparent;
+
+    &:hover {
+      border-color: transparent;
+    }
+
+    :global(.acr-select__indicators) {
+      background-color: transparent;
+
+      :global(.acr-select__indicator) {
+        color: $gray-2;
+        transform-origin: center center;
+        margin-right: 8px;
+        transition: transform $transition ease;
+
+        svg {
+          width: 14px;
+          height: 14px;
+        }
+      }
+    }
+  }
+
+  :global(.acr-select__indicator-separator) {
+    display: none;
+  }
+
+  :global(.acr-select__control.acr-select__control--menu-is-open) {
+    :global(.acr-select__indicators) {
+      :global(.acr-select__indicator) {
+        transform: rotate(-180deg);
+      }
+    }
+  }
+}
+
+.dotPrimary {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: $primary;
+}
+
+.listPrimary {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  position: relative;
+
+  li {
+    padding-left: 20px;
+    position: relative;
+    font-size: 1.125rem;
+    font-weight: 300;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    color: $gray-2;
+
+    &::after {
+      content: "";
+      width: 10px;
+      height: 10px;
+      display: block;
+      border-radius: 50%;
+      background-color: $primary;
+      position: absolute;
+      left: 0;
+      top: calc(50% - 5px);
+    }
+  }
+}
+
+.error {
+  background-color: rgba($error, 0.1);
+  color: $error;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  display: inline-block;
+  border-radius: 4px;
+}

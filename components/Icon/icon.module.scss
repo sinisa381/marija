@@ -1,0 +1,59 @@
+@import "../../styles/base/variables.scss";
+
+.appIcon {
+  fill: currentcolor;
+  width: 1em;
+  height: 1em;
+}
+
+.appIconOutline {
+  stroke: currentcolor;
+  width: 1em;
+  height: 1em;
+}
+
+.circular {
+  animation: rotate 2s linear infinite;
+  height: 1rem;
+  transform-origin: center center;
+  width: 1rem;
+  margin-right: 0.5rem;
+}
+
+.path {
+  stroke-dasharray: 1, 200;
+  stroke-dashoffset: 0;
+  animation: dash 1.5s ease-in-out infinite;
+  stroke-linecap: round;
+  stroke: $black;
+}
+
+.favorite {
+  stroke: $black;
+  transition: fill $transition ease;
+
+  &:global(.active){
+    fill: $black;
+  }
+}
+
+@keyframes rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dash {
+  0% {
+    stroke-dasharray: 1, 200;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 89, 200;
+    stroke-dashoffset: -35px;
+  }
+  100% {
+    stroke-dasharray: 89, 200;
+    stroke-dashoffset: -124px;
+  }
+}

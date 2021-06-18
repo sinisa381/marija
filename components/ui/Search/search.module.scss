@@ -1,0 +1,123 @@
+@import "../../../styles/base/variables.scss";
+
+.search {
+  position: relative;
+
+  input {
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    font-size: 1.5rem;
+    font-weight: 300;
+    padding-left: 4rem;
+    color: $black;
+    outline: none;
+    line-height: 4rem;
+
+    &::placeholder{
+      font-size: 1.25rem;
+      font-weight: 300;
+      color: $gray-2;
+    }
+  }
+
+  &:global(.form){
+    input {
+      padding-left: 1rem;
+
+      &::placeholder{
+        color: rgba($black, 0.6);
+      }
+    }
+  }
+
+  &::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: $gray;
+  }
+
+  &::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 1px;
+    transform-origin: left center;
+    transform: scaleX(0);
+    background-color: $primary;
+    transition: transform $transition ease;
+  }
+
+  :global(.searchIcon) {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 1rem;
+    color: $gray-2;
+    font-size: 2rem;
+    transition: color $transition ease;
+  }
+
+  &:global(.focus){
+    &::after{
+      transform: scaleX(1);
+    }
+
+    :global(.searchIcon) {
+      color: $primary;
+    }
+  }
+
+  &:global(.valid){
+    &::after{
+      transform: scaleX(1);
+      background-color: $success;
+    }
+  }
+
+  &:global(.not-valid){
+    &::after{
+      transform: scaleX(1);
+      background-color: $danger;
+    }
+  }
+
+  :global(.invalid-feedback) {
+    position: absolute;
+    bottom: -10px;
+    transform: translateY(100%);
+    left: 1rem;
+    color: $danger;
+    font-size: 0.875rem;
+    width: 100%;
+  }
+
+  @include media-breakpoint-down(lg) {
+    input {
+      font-size: 1.25rem;
+
+      &::placeholder{
+        font-size: 1.25rem;
+      }
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+
+  }
+}
+
+.close {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}

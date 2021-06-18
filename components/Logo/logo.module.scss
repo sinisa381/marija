@@ -1,0 +1,34 @@
+@import "../../styles/base/variables.scss";
+
+.logo {
+  position: fixed;
+  top: 50px;
+  left: calc((#{$section-spacer} - 1.5625rem) / 2);
+  font-size: 1.5625rem;
+  line-height: 1.5625rem;
+  font-weight: 700;
+  writing-mode: vertical-rl;
+  transform-origin: center center;
+  transform: rotate(-180deg);
+  z-index: 2;
+  transition: color $transition ease;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+
+  &:global(.white) {
+    color: $white;
+  }
+
+  @include media-breakpoint-down(md) {
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+    left: calc((#{$section-spacer/2} - 1.5625rem) / 2);
+  }
+}

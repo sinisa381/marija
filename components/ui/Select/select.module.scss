@@ -1,0 +1,25 @@
+@import "../../../styles/base/variables.scss";
+
+.select {
+  position: relative;
+
+  :global(.selectLabel) {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 1.1rem;
+    font-size: 1.25rem;
+    font-weight: 300;
+    color: $gray-2;
+    transition: all $transition ease;
+
+    &:global(.not-empty){
+      font-size: 1rem;
+      transform: translateY(-34px);
+    }
+  }
+  
+  @include media-breakpoint-down(md) {
+
+  }
+}

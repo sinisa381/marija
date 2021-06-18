@@ -1,0 +1,82 @@
+@import "../../styles/base/variables.scss";
+
+.layout {
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+
+  :global(.swiper-fixed) {
+    :global(.swiper-slide) {
+      opacity: 1 !important;
+    }
+  }
+
+
+
+  @include media-breakpoint-down(md) {
+
+  }
+}
+
+.layoutDashboard {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  position: relative;
+  background-color: $white;
+
+  > div {
+    transition: all $transition $transition-timing;
+    &:first-child{
+      width: $sidebar-width;
+    }
+  }
+  > div {
+    &:last-child{
+      padding-left: $dashboard-spacer;
+      padding-right: $dashboard-spacer/2;
+      width: calc(100% - #{$sidebar-width});
+
+      >section {
+        padding-right: $dashboard-spacer/2;
+      }
+    }
+  }
+
+  @include media-breakpoint-down(lg) {
+    > div {
+      &:first-child{
+        width: $sidebar-width-md;
+      }
+    }
+
+    > div {
+      &:last-child{
+        padding-left: $dashboard-spacer/4;
+        padding-right: $dashboard-spacer/4;
+        width: calc(100% - #{$sidebar-width-md});
+
+        >section {
+          padding-right: $dashboard-spacer/4;
+        }
+      }
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    > div {
+      &:first-child{
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        transform: translateX(-100%);
+      }
+      &:last-child{
+        width: 100%;
+      }
+    }
+  }
+}

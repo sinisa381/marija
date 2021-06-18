@@ -1,0 +1,145 @@
+@import "../../node_modules/bootstrap/scss/functions";
+@import "../../node_modules/bootstrap/scss/variables";
+@import "../../node_modules/bootstrap/scss/mixins";
+
+$primary:                   #ECB387;
+$primary-active:            #DE7D32;
+$primary-cover:             #F9E8DB;
+$secondary:                 #227C9D;
+$white:                     #ffffff;
+$black:                     #151515;
+$dark:                      #353848;
+$light:                     #EDEFF7;
+$cover:                     #F5F3E9;
+$cover-2:                   #DBDFEF;
+$gray:                      #D3D6E2;
+$gray-1:                    #404246;
+$gray-2:                    #777E9C;
+$gray-3:                    #C7CDE3;
+$gray-4:                    #B1B5C6;
+$gray-5:                    #848484;
+$error:                     #a83432;
+
+
+$theme-colors: ();
+
+$theme-colors: map-merge(
+  (
+    "primary":    $primary,
+    "secondary":  $secondary,
+    "light":      $light,
+    "cover":      rgba($black, 0.08),
+  ),
+  $theme-colors
+);
+
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 1140px,
+  xl: 1600px,
+);
+
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 1200px,
+  xl: 1640px,
+);
+
+$body-bg:                     $light;
+$body-color:                  $black;
+$border-color:                rgba($black, 0.1);
+
+$header-height:               96px;
+$header-height-md:            110px;
+
+$transition:                  300ms;
+
+$font-family-base:            'Poppins', verdana;
+$font-family-advanced:        'Merriweather', verdana;
+
+$headings-font-family:        $font-family-advanced;
+$headings-font-weight:        900;
+$line-height:                 1.5;
+$line-height-base:            1.33;
+
+$headings-line-height:        1.2;
+$font-size-base:              1rem;
+
+$headings-margin-bottom:      4.375rem;
+
+$h1-font-size:                $font-size-base * 4.5625;
+$h2-font-size:                $font-size-base * 3.375;
+$h3-font-size:                $font-size-base * 2.8;
+$h4-font-size:                $font-size-base * 2;
+$h5-font-size:                $font-size-base * 1.25;
+$h6-font-size:                $font-size-base;
+
+$btn-height:                    68px;
+$btn-height-lg:                 58px;
+$btn-height-md:                 44px;
+$btn-padding:                   0 3rem;
+$btn-radius:                    50px;
+$btn-fsize:                     1.25rem;
+$btn-fsize-lg:                  1.1rem;
+$btn-fsize-md:                  0.875rem;
+
+$heder-height:                  150px;
+$heder-height-md:               120px;
+
+$content-padding:             1.4rem;
+
+$btn-padding-y:               0;
+$btn-line-height:             2.75rem;
+
+$btn-border-radius:           5rem;
+
+$gutter:                      30px;
+
+$transition-timing:           cubic-bezier(.76,0,.175,1);
+$transition-timing-2:         ease;
+$transition-timing-3:         cubic-bezier(0.5,0,0.25,0.1);
+
+$input-height:                  45px;
+$input-border-radius:           25px;
+$input-padding:                 0 2rem;
+
+$section-spacer:                100px;
+
+$sidebar-width:                 400px;
+$sidebar-width-md:              300px;
+$dashboard-spacer:              64px;
+
+$shadow:                        0px 3px 6px 0px rgba(0,0,0,0.16);
+$shadow-2:                      0px 4px 12px 0px rgba(0,0,0,0.16);
+
+$custom-checkbox-indicator-border-radius: $border-radius;
+$custom-control-indicator-bg: $white;
+$custom-control-indicator-border-color: $gray-4;
+$custom-control-cursor: pointer;
+
+$custom-control-indicator-checked-color: $white;
+$custom-checkbox-indicator-icon-checked: url("data:image/svg+xml,<svg width='13' height='10' viewBox='0 0 13 10' xmlns='http://www.w3.org/2000/svg'><path d='M11.0317 0.293607C11.3298 -0.057066 11.8557 -0.0997066 12.2064 0.198365C12.557 0.496437 12.5997 1.02235 12.3016 1.37302L5.21826 9.70636C4.91551 10.0625 4.37906 10.1001 4.02968 9.78949L0.279673 6.45616C-0.0643129 6.15039 -0.0952969 5.62367 0.210468 5.27968C0.516233 4.93569 1.04296 4.90471 1.38695 5.21048L4.50016 7.97777L11.0317 0.293607Z' fill='#{$custom-control-indicator-checked-color}'/></svg>");
+$custom-control-indicator-bg-size: 65% 65%;
+
+$custom-control-gutter: 0.5rem;
+
+$custom-control-indicator-checked-bg: $primary;
+$custom-control-indicator-checked-border-color: $primary;
+
+$custom-control-indicator-focus-box-shadow:     0 0 0 0.2rem rgba($primary, 0.2);
+$custom-control-indicator-focus-border-color:   0 0 0 0.2rem rgba($primary, 0.2);
+
+$custom-control-indicator-size: 1.8rem;
+$custom-switch-width: $custom-control-indicator-size * 1.75;
+$custom-switch-indicator-border-radius: $custom-control-indicator-size / 2;
+$custom-switch-indicator-size: subtract(
+  $custom-control-indicator-size,
+  $custom-control-indicator-border-width * 4
+);
+
+$custom-control-indicator-border-width: 3px;
+
+$block-radius: 20px;

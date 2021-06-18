@@ -1,0 +1,9 @@
+@import "../../styles/base/variables.scss";
+
+.recipients {
+  margin-top: 2rem;
+
+  @include media-breakpoint-down(lg) {
+
+  }
+}

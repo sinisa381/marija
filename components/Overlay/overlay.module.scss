@@ -1,0 +1,61 @@
+@import "../../styles/base/variables.scss";
+
+.overlay {
+  padding: 2.4rem;
+  background-color: $white;
+  position: absolute;
+  bottom: 0;
+  right: 10px;
+  z-index: 99;
+  box-shadow: $shadow-2;
+  border-top-left-radius: $block-radius;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: $block-radius;
+  border-bottom-right-radius: $block-radius;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(100%) translateY(10px);
+  transition: all $transition ease;
+
+  &:global(.active){
+    opacity: 1;
+    transform: translateY(100%);
+    pointer-events: all;
+  }
+
+  &:global(.md){
+    width: 400px;
+  }
+
+  &:global(.center){
+    right: 50%;
+    transform: translateX(50%) translateY(100%) translateY(10px);
+
+    &:global(.active){
+      transform: translateX(50%) translateY(100%);
+    }
+  }
+
+  &:global(.simple){
+    border-top-left-radius: $block-radius;
+    border-top-right-radius: $block-radius;
+    border-bottom-left-radius: $block-radius;
+    border-bottom-right-radius: $block-radius;
+  }
+
+  @include media-breakpoint-down(sm) {
+
+    &:global(.md){
+      width: 260px;
+    }
+
+    &:global(.center){
+      right: 0;
+      transform: translateX(0) translateY(100%) translateY(10px);
+  
+      &:global(.active){
+        transform: translateX(0) translateY(100%);
+      }
+    }
+  }
+}

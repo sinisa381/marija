@@ -1,0 +1,221 @@
+@import "../../styles/base/variables.scss";
+
+.blockRecepient {
+  width: 100%;
+  height: 100%;
+  padding: 3rem 2rem;
+  background-color: $white;
+  border-radius: $block-radius;
+  display: flex;
+  align-items: center;
+  font-size: 1.25rem;
+  justify-content: center;
+  transition: all $transition ease;
+
+  &:global(.selected){
+    background-color: $primary;
+    color: $black;
+    font-weight: bold;
+  }
+
+  &:global(.small){
+    padding: 1.8rem 2rem;
+  }
+
+  @include media-breakpoint-down(lg) {
+    font-size: 1rem;
+  }
+}
+
+.blockGift {
+  width: 100%;
+  height: 100%;
+  background-color: $white;
+  border-radius: $block-radius;
+  font-size: 1.25rem;
+  overflow: hidden;
+  justify-content: center;
+  transition: all $transition ease;
+
+  &:global(.selected){
+
+  }
+
+
+  @include media-breakpoint-down(lg) {
+    font-size: 1rem;
+  }
+}
+
+.blockGiftImg {
+  width: 100%;
+  height: 40vh;
+  background-position: center center !important;
+  background-size: cover !important;
+
+  @include media-breakpoint-down(lg) {
+    
+  }
+}
+
+.blockOrderImg {
+  width: 100%;
+  height: 40vh;
+  position: relative;
+  border-top-right-radius: $block-radius;
+  border-top-left-radius: $block-radius;
+  border-bottom-right-radius: $block-radius;
+  border-bottom-left-radius: $block-radius;
+  background-position: center center !important;
+  background-size: auto 90% !important;
+  background-repeat: no-repeat !important;
+
+  @include media-breakpoint-down(lg) {
+    
+  }
+}
+
+.blockGiftDescription {
+  padding: 1.6rem;
+  height: calc(100% - 40vh);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.blockGiftPrice {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.button {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  background-color: $primary;
+  justify-content: center;
+  font-size: 1.4rem;
+
+  @include media-breakpoint-down(lg) {
+    font-size: 1.2rem;
+  }
+
+  @include media-breakpoint-down(md) {
+    font-size: 1rem;
+  }
+}
+
+.blockOrder {
+  width: 100%;
+  height: 100%;
+  background-color: $white;
+  border-radius: $block-radius;
+  font-size: 1.25rem;
+  justify-content: center;
+  box-shadow: $shadow;
+  transition: all $transition ease;
+
+  @include media-breakpoint-down(lg) {
+    font-size: 1rem;
+  }
+}
+
+.buttonFavorite {
+  position: absolute;
+  top: 1.6rem;
+  right: 1.6rem;
+
+  &:hover {
+    color: $primary;
+  }
+}
+
+.blockRecipient {
+  width: 100%;
+  height: 460px;
+  background-color: $light;
+  border-radius: $block-radius;
+  font-size: 1.25rem;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  box-shadow: $shadow;
+
+  @include media-breakpoint-down(lg) {
+    font-size: 1rem;
+  }
+
+  @include media-breakpoint-down(md) {
+    flex-direction: column;
+    height: auto;
+  }
+}
+
+.blockRecipientImg {
+  width: 30%;
+  height: 100%;
+  position: relative;
+  border-bottom-right-radius: $block-radius;
+  border-top-right-radius: $block-radius;
+  background-position: center center !important;
+  background-size: cover !important;
+
+  @include media-breakpoint-down(md) {
+    height: 300px;
+    width: 100%;
+  }
+}
+
+.blockRecipientDescription {
+  width: 100%;
+  padding: 1.6rem;
+
+  >div {
+    &:first-child{
+      height: calc(100% - 120px);
+    }
+    &:last-child{
+      height: 120px;
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    width: 100%;
+
+    >div {
+      &:first-child{
+        height: auto;
+      }
+      &:last-child{
+        height: auto;
+
+        button {
+          margin: 0.5rem 0;
+        }
+      }
+    }
+  }
+}
+
+.blockEvents {
+  height: 200px;
+  width: 100%;
+
+  >section {
+    padding-right: 10px;
+  }
+
+  @include media-breakpoint-down(md) {
+    height: auto;
+  }
+}
+
+.blockEvent {
+  box-shadow: $shadow;
+  padding: 2rem;
+  border-radius: $block-radius;
+}

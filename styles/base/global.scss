@@ -1,0 +1,179 @@
+body .scrollbar-track {
+  background-color: transparent;
+  z-index: 11;
+}
+
+body .scrollbar-track.scrollbar-track-x {
+  display: none !important;
+}
+
+body .scrollbar-thumb {
+  width: 4px;
+  left: 2px;
+  background-color: $black;
+}
+
+body .scroll-content {
+  > * {
+    position: relative;
+    overflow: hidden;
+  }
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.lh-1 {
+  line-height: 1;
+}
+
+.mw-720 {
+  max-width: 720px;
+}
+
+.pl-s {
+  padding-left: $section-spacer !important;
+
+  @include media-breakpoint-down(md) {
+    padding-left: $section-spacer/2 !important;
+  }
+}
+
+.pr-s {
+  padding-right: $section-spacer !important;
+
+  @include media-breakpoint-down(md) {
+    padding-right: $section-spacer/2 !important;
+  }
+}
+
+.pr-s2 {
+  padding-right: $section-spacer/2 !important;
+
+  @include media-breakpoint-down(md) {
+    padding-right: $section-spacer/4 !important;
+  }
+}
+
+.pl-md-g {
+  @include media-breakpoint-down(md) {
+    padding-left: $gutter/2 !important;
+  }
+}
+
+.pr-md-g {
+  @include media-breakpoint-down(md) {
+    padding-right: $gutter !important;
+  }
+}
+
+.disableEvents {
+  pointer-events: none;
+}
+
+.mb-g {
+  margin-bottom: $gutter;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 40px $light inset !important;
+}
+
+.custom-checkbox-light.custom-checkbox {
+  min-height: 2.2rem;
+  padding-left: 3.5rem;
+
+  label {
+    font-size: 1.25rem;
+
+    &::after {
+      top: 0;
+      left: -3.5rem;
+    }
+
+    &::before {
+      top: 0;
+      left: -3.5rem;
+    }
+  }
+
+  @include media-breakpoint-down(lg) {
+    label {
+      font-size: 1rem;
+    }
+  }
+}
+
+.custom-checkbox-light.custom-radio {
+  min-height: 2rem;
+  display: flex;
+  align-items: center;
+
+  .custom-control-input {
+    height: 2rem;
+  }
+
+  &.small {
+    label {
+      font-size: 1.25rem;
+    }
+  }
+
+  &.light {
+    .custom-control-label {
+      color: $gray-3;
+    }
+  }
+
+  &.active {
+    .custom-control-label {
+      color: $black;
+    }
+  }
+
+  .custom-control-input:checked ~ .custom-control-label::before {
+    color: $primary;
+    background-color: $white;
+    border-color: $primary;
+  }
+
+  .custom-control-input:checked ~ .custom-control-label::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23ECB387'/%3e%3c/svg%3e");
+  }
+
+  .custom-control-label::after {
+    top: 0;
+  }
+  .custom-control-label::before {
+    top: 0;
+  }
+
+  label {
+    font-size: 1.5rem;
+    font-weight: 400;
+    padding-left: 1rem;
+  }
+
+  @include media-breakpoint-down(lg) {
+    &.small {
+      label {
+        font-size: 1rem;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .mob-plr-0 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
+
+.mw-600 {
+  max-width: 600px;
+}

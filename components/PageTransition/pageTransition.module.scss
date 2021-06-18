@@ -1,0 +1,24 @@
+@import "../../styles/base/variables.scss";
+
+.pageTransition {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background-color: $black;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  transform: scaleY(0);
+
+  &:global(.start){
+    transform: scaleY(1);
+    transform-origin: center bottom;
+    transition: transform $transition $transition-timing;
+  }
+
+  &:global(.end){
+    transform: scaleY(0);
+    transform-origin: center top;
+    transition: transform $transition $transition-timing;
+  }
+}

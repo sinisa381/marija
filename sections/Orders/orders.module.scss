@@ -1,0 +1,10 @@
+@import "../../styles/base/variables.scss";
+
+.orders {
+  margin-top: 2rem;
+  padding-bottom: 400px;
+
+  @include media-breakpoint-down(lg) {
+
+  }
+}

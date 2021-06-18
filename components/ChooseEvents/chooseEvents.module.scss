@@ -1,0 +1,26 @@
+@import "../../styles/base/variables.scss";
+
+.chooseEvents {
+  width: 100vw;
+  margin: 0 auto;
+  padding-left: $section-spacer;
+  padding-right: $section-spacer;
+
+  @include media-breakpoint-down(md) {
+    max-width: calc(900px + #{$section-spacer});
+    margin: 0 auto;
+    padding-left: $section-spacer/2;
+    padding-right: $section-spacer/2;
+  }
+}
+
+.recipientRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 2rem;
+
+  @include media-breakpoint-down(md) {
+    padding-right: 0;
+  }
+}

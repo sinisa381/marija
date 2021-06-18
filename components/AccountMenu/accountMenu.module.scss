@@ -1,0 +1,13 @@
+@import "../../styles/base/variables.scss";
+
+.accountMenu {
+
+  img {
+    width: 64px;
+    height: 64px;
+  }
+
+  @include media-breakpoint-down(md) {
+
+  }
+}

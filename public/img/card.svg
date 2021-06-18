@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="703" height="312" viewBox="0 0 703 312">
+  <defs>
+    <filter id="Card" x="0" y="0" width="478" height="312" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Card-2" x="0" y="0" width="501" height="312" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <clipPath id="clip-path">
+      <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Card)">
+        <rect id="Card-3" data-name="Card" width="460" height="294" rx="16" transform="translate(-0.09)" fill="#fff"/>
+      </g>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f08f57"/>
+    </linearGradient>
+    <filter id="Card-4" x="0" y="0" width="501" height="312" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-3"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <clipPath id="clip-path-2">
+      <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Card-2)">
+        <rect id="Card-5" data-name="Card" width="483" height="294" rx="16" transform="translate(-0.09)" fill="#fff"/>
+      </g>
+    </clipPath>
+    <linearGradient id="linear-gradient-3" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#de7d32"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#ecb387"/>
+    </linearGradient>
+  </defs>
+  <g id="Сгруппировать_292" data-name="Сгруппировать 292" transform="translate(-524 -290)">
+    <g id="TextFieldUnactive" transform="translate(533.094 296)">
+      <rect id="Text_H2" data-name="Text H2" width="460" height="294" rx="16" transform="translate(233.906)" fill="#c7cde3"/>
+      <g id="Сгруппировать_228" data-name="Сгруппировать 228" opacity="0.18" clip-path="url(#clip-path)">
+        <path id="Контур_102" data-name="Контур 102" d="M64.486-1.114c34.741-1.534,61.661,29.073,60.127,68.363s-30.941,72.384-65.682,73.918S-2.731,112.094-1.2,72.8,29.744.42,64.486-1.114Z" transform="translate(-62.975 198.736) rotate(-17)" fill="url(#linear-gradient)"/>
+        <path id="Контур_103" data-name="Контур 103" d="M43.834-1.3C67.047-3.005,84.482,14.236,82.774,37.211S60.864,80.195,37.651,81.9-3,66.368-1.29,43.394,20.62.41,43.834-1.3Z" transform="translate(354.391 253.95) rotate(-47)" fill="url(#linear-gradient)"/>
+        <g id="Эллипс_56" data-name="Эллипс 56" transform="translate(38.906 247)" fill="none" stroke="#f9d4bf" stroke-width="9">
+          <ellipse cx="36" cy="42.5" rx="36" ry="42.5" stroke="none"/>
+          <ellipse cx="36" cy="42.5" rx="31.5" ry="38" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <path id="Rect" d="M16,0H434a0,0,0,0,1,0,0V69a0,0,0,0,1,0,0H16A16,16,0,0,1,0,53V16A16,16,0,0,1,16,0Z" transform="translate(793 350)" fill="#2a2a2a"/>
+    <g transform="matrix(1, 0, 0, 1, 524, 290)" filter="url(#Card-4)">
+      <path id="Card-6" data-name="Card" d="M16,0H467a16,16,0,0,1,16,16V278a16,16,0,0,1-16,16H16A16,16,0,0,1,0,278V16A16,16,0,0,1,16,0Z" transform="translate(9 6)" fill="#fdf6f0"/>
+    </g>
+    <g id="Card_Up" data-name="Card Up" transform="translate(533.094 296)" opacity="0.37" clip-path="url(#clip-path-2)">
+      <path id="Контур_104" data-name="Контур 104" d="M89.662-1.1c48.743-1.294,87.119,37.174,85.715,85.92s-42.057,89.312-90.8,90.606S-2.543,138.248-1.139,89.5,40.919.189,89.662-1.1Z" transform="translate(-35.255 210.568)" fill="url(#linear-gradient-3)"/>
+      <path id="Контур_105" data-name="Контур 105" d="M59.632-1.723c32.3-1.648,57.123,25.487,55.447,60.609s-29.217,64.929-61.515,66.577S-3.559,99.976-1.884,64.854,27.333-.075,59.632-1.723Z" transform="translate(381.354 18.777) rotate(-47)" fill="url(#linear-gradient-4)"/>
+      <g id="Контур_156" data-name="Контур 156" transform="translate(68.557 261.952)" fill="none" opacity="0.66">
+        <path d="M53.3,0c29.437,0,53.3,22.844,53.3,51.024s-23.864,51.024-53.3,51.024S0,79.2,0,51.024,23.864,0,53.3,0Z" stroke="none"/>
+        <path d="M 53.30127334594727 8.999984741210938 C 28.87347412109375 8.999984741210938 9 27.85196685791016 9 51.024169921875 C 9 74.19637298583984 28.87347412109375 93.04833221435547 53.30127334594727 93.04833221435547 C 77.72906494140625 93.04833221435547 97.60254669189453 74.19637298583984 97.60254669189453 51.024169921875 C 97.60254669189453 27.85196685791016 77.72906494140625 8.999984741210938 53.30127334594727 8.999984741210938 M 53.30127334594727 -1.52587890625e-05 C 82.73875427246094 -1.52587890625e-05 106.6025466918945 22.84430694580078 106.6025466918945 51.024169921875 C 106.6025466918945 79.20403289794922 82.73875427246094 102.0483322143555 53.30127334594727 102.0483322143555 C 23.86379241943359 102.0483322143555 0 79.20403289794922 0 51.024169921875 C 0 22.84430694580078 23.86379241943359 -1.52587890625e-05 53.30127334594727 -1.52587890625e-05 Z" stroke="none" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

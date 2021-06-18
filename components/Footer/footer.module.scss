@@ -1,0 +1,104 @@
+@import "../../styles/base/variables.scss";
+
+.footer {
+  transition: clip-path $transition*2 ease;
+  clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);
+
+  &:global(.active) {
+    transition-delay: 300ms;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+  }
+}
+
+.footerInner {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  background-color: $black;
+  padding-left: $section-spacer;
+  padding-right: $section-spacer;
+
+  @include media-breakpoint-down(md) {
+    padding-left: $section-spacer/4;
+    padding-right: $section-spacer/4;
+  }
+}
+
+.footerTop {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.footerBottom {
+  padding-bottom: 6rem;
+}
+
+.footerButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  h2 {
+    margin-right: 6rem;
+    margin-bottom: 0;
+  }
+
+  @include media-breakpoint-down(lg) {
+    h2 {
+      margin-right: 4rem;
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    h2 {
+      margin-right: 2rem;
+    }
+  }
+}
+
+
+.footerSocials {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  @include media-breakpoint-down(md) {
+    margin: 1rem 0;
+    justify-content: center;
+  }
+}
+
+.footerButtons {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+
+  >* {
+    &:first-child{
+      :global(.dot){
+        display: none;
+      }
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    align-items: flex-start;
+    >* {
+      &:first-child{
+        :global(.dot){
+          display: block;
+        }
+      }
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}

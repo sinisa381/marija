@@ -1,0 +1,1 @@
+export {default as BarRecipient} from './BarRecipient.jsx';

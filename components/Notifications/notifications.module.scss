@@ -1,0 +1,31 @@
+@import "../../styles/base/variables.scss";
+
+.notifications {
+  position: relative;
+
+  @include media-breakpoint-down(md) {
+
+  }
+}
+
+.icon {
+  font-size: 2rem;
+
+  circle{
+    color: $primary
+  }
+}
+
+.notificationRow {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid $border-color;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+
+  &:global(.last){
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+}

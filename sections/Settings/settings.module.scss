@@ -1,0 +1,10 @@
+@import "../../styles/base/variables.scss";
+
+.settings {
+
+  margin-top: 2rem;
+
+  @include media-breakpoint-down(lg) {
+
+  }
+}

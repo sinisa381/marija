@@ -1,0 +1,114 @@
+@import "../../styles/base/variables.scss";
+
+.gift {
+  position: relative;
+  padding-bottom: 1000px;
+  display: flex;
+  align-items: center;
+}
+
+.giftMobile {
+  padding-top: 2rem;
+}
+
+.imgs {
+  width: 400px;
+
+  >* {
+    width: 100%;
+    height: 500px;
+    background-position: center center !important;
+    background-size: cover !important;
+    margin-bottom: $gutter;
+  }
+
+  @include media-breakpoint-down(lg) {
+    width: 320px;
+  }
+}
+
+.description {
+  position: absolute;
+  display: block;
+  top: 0;
+  height: 100vh;
+  left: 500px;
+  width: calc(100% - 500px);
+
+  :global(.descriptionInner) {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    transform: translateY(-50%) translateY(20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: all $transition ease;
+
+    &:global(.active){
+      opacity: 1;
+      pointer-events: all;
+      transform: translateY(-50%) translateY(20px);
+
+      :global(.en-1), :global(.en-2), :global(.en-3) {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      :global(.en-1){
+        transition-delay: 300ms;
+        transition-duration: 300ms;
+      }
+
+      :global(.en-2){
+        transition-delay: 300ms;
+        transition-duration: 600ms;
+      }
+
+      :global(.en-3){
+        transition-delay: 300ms;
+        transition-duration: 900ms;
+      }
+    }
+  }
+
+  :global(.en-1), :global(.en-2), :global(.en-3) {
+    transform: translateY(50px);
+    opacity: 0;
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+  }
+
+  @include media-breakpoint-down(lg) {
+    width: calc(100% - 380px);
+    left: 380px;
+  }
+}
+
+.favorite {
+  font-size: 2rem;
+
+  svg {
+    transition: all $transition ease;
+  }
+
+  &:global(.active){
+    
+    :global(.activeFill){
+      fill: $primary;
+    }
+    svg {
+      stroke: $primary;
+    }
+  }
+}
+
+.giftImg {
+  width: 100%;
+  height: 400px;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: cover !important;
+}

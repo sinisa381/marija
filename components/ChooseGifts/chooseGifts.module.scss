@@ -1,0 +1,67 @@
+@import "../../styles/base/variables.scss";
+
+.chooseGifts {
+  width: 100vw;
+  margin: 0 auto;
+  padding-left: $section-spacer;
+  padding-right: 0;
+
+  @include media-breakpoint-down(md) {
+    max-width: calc(900px + #{$section-spacer});
+    margin: 0 auto;
+    padding-left: $section-spacer/2;
+    padding-right: $section-spacer/2;
+  }
+}
+
+.giftRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 2rem;
+
+  @include media-breakpoint-down(md) {
+    padding-right: 0;
+  }
+}
+
+.giftEvent {
+  margin: 1rem 0;
+  font-size: 1.5rem;
+  font-weight: 300;
+  position: relative;
+  display: flex;
+  align-items: center;
+  transition: all $transition ease;
+
+  &::after{
+    content: '';
+    display: block;
+    width: 1px;
+    height: 1.5rem;
+    position: absolute;
+    left: -10px;
+    bottom: 2px;
+    background-color: $primary;
+    transform: scaleY(0);
+    transform-origin: center bottom;
+    transition: transform $transition ease;
+  }
+
+  &:global(.active){
+    font-weight: 400;
+    transform: translateX(5px);
+
+    &::after{
+      transform: scaleY(1);
+    }
+  }
+
+  @include media-breakpoint-down(lg) {
+    font-size: 1.25rem;
+  }
+
+  @include media-breakpoint-down(md) {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,30 @@
+@import "../../styles/base/variables.scss";
+
+.gifts {
+  margin-top: 2rem;
+  min-height: 100vh;
+}
+
+.favorites {
+  display: flex;
+  align-items: center;
+
+  &:global(.active){
+    svg{
+      :global(.activeFill) {
+        fill: $primary;
+        stroke: $primary;
+      }
+    }
+  }
+
+  svg {
+    font-size: 1.8rem;
+    color: $gray-2;
+    margin-right: 1rem;
+
+    >* {
+      transition: all $transition ease;
+    }
+  }
+}
