@@ -3,16 +3,6 @@ const app = {
   projectName: "be wather my friend",
   projectLogo: "marija colic.",
   speed: 300,
-  apis: {
-    user: "https://thoughtful-flower-api.herokuapp.com/api/v1/users/me",
-    login: "http://thoughtful-flower-api.herokuapp.com/api/v1/login",
-    logout: "http://thoughtful-flower-api.herokuapp.com/api/v1/logout",
-    signup: "http://thoughtful-flower-api.herokuapp.com/api/v1/signup",
-    products: "https://thoughtful-flower-api.herokuapp.com/api/v1/products",
-    recipients: "https://thoughtful-flower-api.herokuapp.com/api/v1/users",
-    categories: "https://thoughtful-flower-api.herokuapp.com/api/v1/categories",
-  },
-
   footer: {
     socials: [
       {
@@ -30,15 +20,6 @@ const app = {
     ],
     copyright: `© ${new Date().getFullYear()} Sinisa Colic`,
   },
-
-  dashboardNavigation: [
-    { name: "Your orders", icon: "shoping", link: "/dashboard" },
-    { name: "Gifts", icon: "giftN", link: "/dashboard/gifts" },
-    { name: "Recipients", icon: "heart", link: "/dashboard/recipients" },
-    { name: "Events", icon: "calendarN", link: "/dashboard/events" },
-    { name: "My information", icon: "user", link: "/dashboard/profile" },
-    { name: "Payment method", icon: "card", link: "/dashboard/payment" },
-  ],
 
   relations: [
     {
